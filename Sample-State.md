@@ -1,4 +1,5 @@
- {
+```
+{
     entities: {
         users: {
             1: {
@@ -73,5 +74,13 @@
                 status: "in review"
             }
         }
+        ui: {
+            loading: true / false
+        },
+        errors: {
+            login: ["Incorrect username/password combination"]
+        },
+        session: { currentUserId: 25 }
     }
  }
+```
