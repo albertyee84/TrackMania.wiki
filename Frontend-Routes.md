@@ -20,3 +20,7 @@ The following routes defined in `App`, will render components in the "main compo
 * `/projectId/stories`
     * `StoriesIndex`
         * `StoriesIndexItem`
+* `/projectId/stories/new`
+    * `StoriesForm`
+* `/projectId/stories/edit`
+    * `StoriesForm`
