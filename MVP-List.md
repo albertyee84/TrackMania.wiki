@@ -2,7 +2,7 @@
 ### 1. New account creation, login, and guest/demo login(2 days)
 * Users can signup, sign in, log out
 * Users can use a demo login to try the site
-*Users can't use certain features without logging in
+* Users can't use certain features without logging in
 ### 2. A production README (0.5 days)
 ### 3. Hosting on Heroku(0.1 days)
 ### 4. Projects/Project Page (2-4 days)
