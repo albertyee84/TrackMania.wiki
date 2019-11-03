@@ -9,7 +9,7 @@
 * Private dashboard of all projects
 ### 5. Stories (2-4 days)
 * Users are able to create stories on their own project
-### 6. Story Workflow(2-4 
+### 6. Story Workflow(2-4 days)
 ### 7. Drag and Drop Prioritization (2-4 days)
 * Users are able to drag and drop each story to the appropriate priority(done, current, icebox, etc...)
 ### 8. Bonus: Iterations
