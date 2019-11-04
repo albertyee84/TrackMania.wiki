@@ -1,4 +1,4 @@
-# MVP List# 
+# MVP List
 ### 1. New account creation, login, and guest/demo login(2 days)
 * Users can signup, sign in, log out
 * Users can use a demo login to try the site
