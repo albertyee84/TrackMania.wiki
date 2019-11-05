@@ -16,8 +16,8 @@
 * `PATCH /api/:projectId/stories/:id` -update story
 * `DELETE /api/stories/id` -delete story
 ## `Followers`
-* `POST /api/stories/story_id/followers` -follow a story
-* `DELETE /api/stories/story_id/followers` -unfollow a story
+* `POST /api/followers` -follow a story
+* `DELETE /api/followers` -unfollow a story
 ## `Reviewers`
-* `POST /api/stories/story_id/reviewers` -add reviewer to a story
-* `DELETE /api/stories/story_id/reviews` -remove reviewer to a story
+* `POST /api//reviewers` -add reviewer to a story
+* `DELETE /api/reviews` -remove reviewer to a story
