@@ -1,6 +1,6 @@
 # Welcome to the FullStackProject wiki!
 
-![TrackMania Live](https://trackmania.herokuapp.com/)
+[TrackMania Live](https://trackmania.herokuapp.com/)
 
 * [MVP List](https://github.com/albertyee84/FullStackProject/wiki/MVP-List)
 * [Schema](https://github.com/albertyee84/FullStackProject/wiki/Schema)
