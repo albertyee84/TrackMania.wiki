@@ -19,9 +19,10 @@
 | `id`           | integer   | primary key, not null          |
 | `user_id`      | integer   | foreign key, not null, indexed |
 | `project_name` | string    | not null                       |
+| `archived`     | boolean   | not null, indexed              |
 | `created_at`   | datetime  | not null                       |
 | `updated_at`   | datetime  | not null                       |
-* index on user_id
+* index on user_id, project_name, 
 * user_id references users
 
 ## `stories`
