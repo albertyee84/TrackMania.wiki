@@ -12,7 +12,7 @@
 * `GET /api/:userId/projects/:search` -gets all projects for current user that includes ":search" param
 * `GET /api/:userId/projects/limited` -gets first 4 projects for current user
 * `POST /api/:userId/projects` -new project creation
-* `PATCH /projects/:id` -update project for archiving unarchiving
+* `PATCH /api/:userId/projects/:id` -update project for archiving unarchiving
 ## `Stories`
 * `GET /api/:projectId/stories` -gets all stories for current project
 * `POST /api/:projectId/stories` -new story for current project
