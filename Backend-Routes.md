@@ -9,12 +9,14 @@
 * `DELETE /api/session` -log out
 ## `Projects`
 * `GET /api/:userId/projects` -gets all projects for current user
+* `GET /api/:userId/projects/:search` -gets all projects for current user that includes ":search" param
+* `GET /api/:userId/projects/limited` -gets first 4 projects for current user
 * `POST /api/:userId/projects` -new project creation
 ## `Stories`
 * `GET /api/:projectId/stories` -gets all stories for current project
 * `POST /api/:projectId/stories` -new story for current project
 * `PATCH /api/:projectId/stories/:id` -update story
-* `DELETE /api/stories/id` -delete story
+* `DELETE /api/stories/:id` -delete story
 ## `Followers`
 * `POST /api/followers` -follow a story
 * `DELETE /api/followers` -unfollow a story
