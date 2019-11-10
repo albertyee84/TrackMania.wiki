@@ -5,29 +5,28 @@
             1: {
                 id: 1,
                 username: "Luke",
-                email: "luke@tattooine.com"
             },
             2: {
                 id: 2,
                 username: "Anakin",
-                email: "darthvader@deathstar.com"
             },
             3: {
                 id: 3,
                 username: "Yoda",
-                email: "master@dagobah.com"
             }
         },
         projects: {
             1: {
                 id: 1,
                 user_id: 2,
-                project_name: "death star"
+                project_name: "death star",
+                archived: false,
             },
             2: {
                 id; 2,
                 user_id: 1,
-                project_name: "learn the force"
+                project_name: "learn the force",
+                archived: true
             }
         },
         stories: {
