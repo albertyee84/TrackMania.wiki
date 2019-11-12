@@ -14,9 +14,9 @@
 * `POST /api/:userId/projects` -new project creation
 * `PATCH /api/:userId/projects/:id` -update project for archiving unarchiving
 ## `Stories`
-* `GET /api/:projectId/stories` -gets all stories for current project
-* `POST /api/:projectId/stories` -new story for current project
-* `PATCH /api/:projectId/stories/:id` -update story
+* `GET /api/stories` -gets all stories for current project
+* `POST /api/stories` -new story for current project
+* `PATCH /api/stories/:id` -update story
 * `DELETE /api/stories/:id` -delete story
 ## `Followers`
 * `POST /api/followers` -follow a story
