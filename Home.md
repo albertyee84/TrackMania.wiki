@@ -1,4 +1,4 @@
-# Welcome to the FullStackProject wiki!
+# Welcome to the TrackMania wiki!
 
 [TrackMania Live](https://trackmania.herokuapp.com/)
 
